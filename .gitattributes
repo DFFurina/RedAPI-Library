@@ -1,0 +1,5 @@
+# 投影是二进制
+*.litematic binary
+index.json linguist-generated=true
+
+# 单独仓库，不需要 LFS
